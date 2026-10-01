@@ -1,0 +1,1 @@
+_Generated from [`docs/wiki/`](https://github.com/vishalkhondre/speckit-aisdlc/tree/main/docs/wiki) at commit [`a0c69c7`](https://github.com/vishalkhondre/speckit-aisdlc/commit/a0c69c7c8bc4f70ac8c1e4ca5f3fc65f344f4fa7). Do not edit the wiki directly; change the files in the repository instead._
